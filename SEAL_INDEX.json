@@ -1,0 +1,56 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "real-workload-sklearn-secret-scan-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/real-workload-sklearn-secret-scan-2026-11-29/",
+   "decision_id": "fd_25380cb9eaf544f3bbc7b2fd",
+   "ip_flagged": 0,
+   "merkle_root": "d192a380b19cc97ee8591cc9af8b60aed69f54cde899961a484d756f5fbef23c",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000854",
+   "seal_number": 854,
+   "sealed_at": "2026-11-28T22:55:56Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "real-precision-repair-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/real-precision-repair-2026-11-29/",
+   "decision_id": "fd_f73494fca6d74ac68fad45fc",
+   "ip_flagged": 0,
+   "merkle_root": "118723394534bf08e6fb8d9e2d219a20663d076855cf5b536fecb3c3b2c69ce7",
+   "seal_label": "OMEGA-000000863",
+   "seal_number": 863,
+   "sealed_at": "2026-11-28T23:14:08Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_rsp_offline.py: exit 0 \u00b7 }"
+  },
+  "real-memory-multi-agent-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/real-memory-multi-agent-2026-11-29/",
+   "decision_id": "fd_26336ca68137479eabf28536",
+   "ip_flagged": 0,
+   "merkle_root": "4a48132a2734cf05cb64e9caba07ee180c3fdf7f27df5f6bcde257649a0a4f2f",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000865",
+   "seal_number": 865,
+   "sealed_at": "2026-11-28T23:32:03Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  },
+  "real-governed-workload-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/real-governed-workload-2026-11-29/",
+   "decision_id": "fd_9aaf4966627e4600bf85179a",
+   "ip_flagged": 0,
+   "merkle_root": "b13e066e0d865bb85fc4aaba3e30f5de4e842b0a4db8a95aa1baa8207fc36347",
+   "seal_label": "OMEGA-000000855",
+   "seal_number": 855,
+   "sealed_at": "2026-11-28T22:56:32Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_real_offline.py: exit 0 \u00b7 verdict REAL_WORKLOAD_VERIFIED"
+  }
+ }
+}
