@@ -1,0 +1,69 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 4,
+  "PASS": 3,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 1,
+  "verifiers_run_ok": 3,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "real-governed-workload-2026-11-29",
+   "seal": "OMEGA-000000855",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_real_offline.py",
+   "tail": "verdict REAL_WORKLOAD_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "real-memory-multi-agent-2026-11-29",
+   "seal": "OMEGA-000000865",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_rma_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 3.19
+  },
+  {
+   "bundle": "real-precision-repair-2026-11-29",
+   "seal": "OMEGA-000000863",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_rsp_offline.py",
+   "tail": "KeyError: '35e858cd58ae6470044cbf6f45d88ffda7d772a28502c6ab0d3868ee17c8bee2'",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "published_explanation": "its verifier re-reads private key files that are never published, so nobody outside can run it fully",
+   "seconds": 1.15
+  },
+  {
+   "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+   "seal": "OMEGA-000000854",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_real_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.04
+  }
+ ]
+}
